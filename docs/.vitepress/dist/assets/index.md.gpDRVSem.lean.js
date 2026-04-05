@@ -1,0 +1,1 @@
+import{_ as e,o as t,c as n,ae as r}from"./chunks/framework.Czhw_PXq.js";const h=JSON.parse('{"title":"OpenClaw 日记","description":"","frontmatter":{},"headers":[],"relativePath":"index.md","filePath":"index.md"}'),l={name:"index.md"};function o(i,a,d,s,p,c){return t(),n("div",null,[...a[0]||(a[0]=[r("",6)])])}const m=e(l,[["render",o]]);export{h as __pageData,m as default};
